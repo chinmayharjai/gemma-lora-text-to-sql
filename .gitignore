@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Generated artifacts
+data/banking.db
+outputs/
+*.safetensors
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db

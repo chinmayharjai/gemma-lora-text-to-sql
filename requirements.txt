@@ -1,0 +1,14 @@
+# --- Local (CPU) — data generation & evaluation only ---
+numpy>=1.24
+
+# --- Training / inference (GPU; installed automatically in Colab) ---
+# On Colab the notebook runs:  pip install unsloth datasets
+# Listed here for reference / non-Colab GPU machines:
+# unsloth
+# datasets>=2.18
+# trl>=0.9
+# peft>=0.10
+# transformers>=4.50
+# bitsandbytes>=0.43
+# accelerate>=0.30
+# torch>=2.3
